@@ -1,0 +1,16 @@
+{"seq": 1, "at": 0, "device": "teacher", "kind": "page", "session": "J1", "page": "P1", "anchor": "start"}
+{"seq": 2, "at": 1, "device": "old", "kind": "ready", "boot": 7, "session": "J1"}
+{"seq": 3, "at": 2, "device": "old", "kind": "received", "boot": 7, "rev": 11, "page": "P1", "anchor": "start", "part": 1}
+{"seq": 4, "at": 3, "device": "old", "kind": "apply", "boot": 7, "rev": 11, "row": 1, "from_col": 1, "to_col": 5, "masks": [1, 1, 3, 2, 9]}
+{"seq": 5, "at": 4, "device": "old", "kind": "apply", "boot": 7, "rev": 11, "row": 2, "from_col": 1, "to_col": 8, "masks": [2, 3, 5, 2, 7, 6, 3, 1]}
+{"seq": 6, "at": 5, "device": "old", "kind": "touch", "boot": 7, "rev": 11, "session": "J1", "cell": [1, 2], "key": "confirm"}
+{"seq": 7, "at": 6, "device": "teacher", "kind": "page", "session": "J1", "page": "P2", "anchor": "next"}
+{"seq": 8, "at": 7, "device": "old", "kind": "received", "boot": 7, "rev": 12, "page": "P2", "anchor": "next", "part": 1}
+{"seq": 9, "at": 8, "device": "loan", "kind": "ready", "boot": 1, "session": "J1"}
+{"seq": 10, "at": 9, "device": "old", "kind": "touch", "boot": 7, "rev": 12, "session": "J1", "cell": [1, 2], "key": "next"}
+{"seq": 11, "at": 10, "device": "loan", "kind": "apply", "boot": 1, "rev": 20, "block": [1, 1, 2, 2], "masks": [0, 3, 1, 1], "session": "J1", "page": "P1", "anchor": "start", "part": 1}
+{"seq": 12, "at": 11, "device": "loan", "kind": "apply", "boot": 1, "rev": 20, "block": [3, 4, 3, 6], "masks": [2, 9, 1], "session": "J1", "page": "P1", "anchor": "start", "part": 1}
+{"seq": 13, "at": 12, "device": "old", "kind": "blank", "boot": 6, "rev": 13, "block": [1, 1, 2, 8]}
+{"seq": 14, "at": 13, "device": "old", "kind": "assign", "session": "J2"}
+{"seq": 15, "at": 14, "device": "old", "kind": "blank", "boot": 7, "rev": 14, "block": [1, 1, 2, 8]}
+{"seq": 16, "at": 15, "device": "old", "kind": "ready", "boot": 7, "session": "J2"}
