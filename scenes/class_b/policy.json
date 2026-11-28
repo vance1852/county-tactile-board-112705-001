@@ -1,0 +1,42 @@
+{
+  "devices": {
+    "d1": {
+      "rows": 2,
+      "cols": 6,
+      "ack": "block",
+      "orientation": "normal",
+      "bad": [[1, 4]],
+      "factory_blank": [[2, 6]]
+    },
+    "d2": {
+      "rows": 3,
+      "cols": 4,
+      "ack": "row",
+      "orientation": "reverse",
+      "bad": [[3, 1]],
+      "factory_blank": []
+    }
+  },
+  "pages": {
+    "P3": {
+      "anchors": {
+        "start": [
+          [1, 2],
+          [3, 0],
+          [4, 5],
+          [6, 1],
+          [2, 3],
+          [5, 4],
+          [1, 6],
+          [3, 2]
+        ],
+        "note": [
+          [7, 1],
+          [2, 5],
+          [4, 0],
+          [6, 3]
+        ]
+      }
+    }
+  }
+}

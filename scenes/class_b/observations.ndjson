@@ -1,0 +1,30 @@
+{"seq": 1, "at": 0, "device": "teacher", "kind": "page", "session": "J3", "page": "P3", "anchor": "start"}
+{"seq": 2, "at": 1, "device": "d1", "kind": "ready", "boot": 3, "session": "J3"}
+{"seq": 3, "at": 2, "device": "d1", "kind": "received", "boot": 3, "rev": 30, "page": "P3", "anchor": "start", "part": 1}
+{"seq": 4, "at": 3, "device": "d1", "kind": "apply", "boot": 3, "rev": 30, "block": [1, 1, 1, 3], "masks": [1, 2, 3], "session": "J3", "page": "P3", "anchor": "start", "part": 1}
+{"seq": 5, "at": 4, "device": "d1", "kind": "apply", "boot": 3, "rev": 30, "block": [1, 5, 1, 6], "masks": [0, 4], "session": "J3", "page": "P3", "anchor": "start", "part": 1}
+{"seq": 6, "at": 5, "device": "d1", "kind": "apply", "boot": 3, "rev": 30, "block": [2, 1, 2, 5], "masks": [5, 6, 1, 2, 3], "session": "J3", "page": "P3", "anchor": "start", "part": 1}
+{"seq": 7, "at": 6, "device": "d1", "kind": "touch", "boot": 3, "rev": 30, "session": "J3", "cell": [1, 4], "key": "confirm"}
+{"seq": 8, "at": 7, "device": "d1", "kind": "touch", "boot": 3, "rev": 30, "session": "J3", "cell": [2, 3], "key": "confirm"}
+{"seq": 9, "at": 8, "device": "d1", "kind": "touch", "boot": 3, "rev": 30, "session": "J3", "cell": [2, 5], "key": "next"}
+{"seq": 10, "at": 9, "device": "d1", "kind": "received", "boot": 3, "rev": 31, "page": "P3", "anchor": "start", "part": 2}
+{"seq": 11, "at": 10, "device": "d1", "kind": "touch", "boot": 3, "rev": 31, "session": "J3", "cell": [1, 1], "key": "next"}
+{"seq": 12, "at": 11, "device": "d1", "kind": "apply", "boot": 3, "rev": 31, "block": [1, 1, 1, 3], "masks": [5, 4, 1], "session": "J3", "page": "P3", "anchor": "start", "part": 2}
+{"seq": 13, "at": 12, "device": "d1", "kind": "apply", "boot": 3, "rev": 31, "block": [1, 5, 1, 6], "masks": [6, 3], "session": "J3", "page": "P3", "anchor": "start", "part": 2}
+{"seq": 14, "at": 13, "device": "d1", "kind": "apply", "boot": 3, "rev": 31, "block": [2, 1, 2, 1], "masks": [2], "session": "J3", "page": "P3", "anchor": "start", "part": 2}
+{"seq": 15, "at": 14, "device": "d1", "kind": "touch", "boot": 3, "rev": 31, "session": "J3", "cell": [2, 1], "key": "next"}
+{"seq": 16, "at": 15, "device": "teacher", "kind": "page", "session": "J3", "page": "P3", "anchor": "note"}
+{"seq": 17, "at": 16, "device": "d1", "kind": "received", "boot": 3, "rev": 32, "page": "P3", "anchor": "note", "part": 1}
+{"seq": 18, "at": 17, "device": "d1", "kind": "apply", "boot": 3, "rev": 32, "block": [1, 1, 1, 3], "masks": [7, 1, 2], "session": "J3", "page": "P3", "anchor": "note", "part": 1}
+{"seq": 19, "at": 18, "device": "d1", "kind": "apply", "boot": 3, "rev": 32, "block": [1, 5, 1, 6], "masks": [5, 4], "session": "J3", "page": "P3", "anchor": "note", "part": 1}
+{"seq": 20, "at": 19, "device": "d1", "kind": "apply", "boot": 3, "rev": 32, "block": [2, 1, 2, 3], "masks": [0, 6, 3], "session": "J3", "page": "P3", "anchor": "note", "part": 1}
+{"seq": 21, "at": 20, "device": "d1", "kind": "touch", "boot": 3, "rev": 32, "session": "J3", "cell": [1, 1], "key": "confirm"}
+{"seq": 22, "at": 21, "device": "d1", "kind": "received", "boot": 3, "rev": 33, "page": "P3", "anchor": "note", "part": 1}
+{"seq": 23, "at": 22, "device": "d1", "kind": "apply", "boot": 3, "rev": 33, "block": [1, 1, 1, 3], "masks": [9, 9, 9], "session": "J3", "page": "P3", "anchor": "note", "part": 1}
+{"seq": 24, "at": 23, "device": "d1", "kind": "touch", "boot": 3, "rev": 32, "session": "J3", "cell": [1, 2], "key": "confirm"}
+{"seq": 25, "at": 24, "device": "d1", "kind": "touch", "boot": 3, "rev": 32, "session": "J3", "cell": [2, 6], "key": "confirm"}
+{"seq": 26, "at": 25, "device": "d1", "kind": "touch", "boot": 2, "rev": 32, "session": "J3", "cell": [1, 3], "key": "confirm"}
+{"seq": 27, "at": 26, "device": "d1", "kind": "blank", "boot": 3, "rev": 34, "block": [1, 1, 2, 6]}
+{"seq": 28, "at": 27, "device": "d1", "kind": "assign", "session": "J4"}
+{"seq": 29, "at": 28, "device": "d1", "kind": "ready", "boot": 3, "session": "J4"}
+{"seq": 30, "at": 29, "device": "d2", "kind": "ready", "boot": 9, "session": "J3"}
